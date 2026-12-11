@@ -34,6 +34,7 @@ Full tracker: [certifications](https://github.com/timbutlerjr11-arch/certificati
 
 | Project | What it is | Status |
 | --- | --- | --- |
+| [cybersecurity-labs](https://github.com/timbutlerjr11-arch/cybersecurity-labs) | Hands-on lab write-ups: networking, virtualization and cloud fundamentals | Active |
 | [jarvis](https://github.com/timbutlerjr11-arch/jarvis) | Personal assistant system: scheduled AI agents, knowledge vaults and a command dashboard | In development |
 | [homelab](https://github.com/timbutlerjr11-arch/homelab) | Lab builds, configurations and write-ups | Setting up |
 | [certifications](https://github.com/timbutlerjr11-arch/certifications) | Certification tracker and study notes | Active |
